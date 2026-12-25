@@ -1,0 +1,6 @@
+# Week 4: House Rent Prediction App
+
+A Streamlit app that predicts monthly house rent in Hyderabad using a saved Gradient Boosting model.
+
+- Live app: https:house-rent-in-india.streamlit.app
+- Demo video: https:drive.google.com/file/d/1To2CNfrRWVEnS6J_6lJlNPFCfbHCsw9B/view?usp=sharing
